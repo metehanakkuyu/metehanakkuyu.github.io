@@ -731,6 +731,10 @@ p {
     grid-template-columns: 1fr;
     gap: 0.25rem;
   }
+  .phone {
+    right: 0.5rem;
+    width: 30%;
+  }
 }
 
 @media (prefers-reduced-motion: reduce) {
